@@ -1,0 +1,2 @@
+# Add only dependencies that the team actually uses and tests.
+# Prefer Python standard-library solutions where practical.
