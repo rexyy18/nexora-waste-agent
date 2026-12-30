@@ -1,0 +1,5 @@
+
+group_id,conflicting_categories,image_count,visual_observation,decision,reason,status
+1,glass|metal,4,Circular object with material not conclusively identifiable,quarantine,Conflicting labels cannot be resolved from available visual evidence,pending_source_verification
+2,glass|plastic,4,Transparent bottle-like object with material not conclusively identifiable,quarantine,Conflicting labels cannot be resolved from available visual evidence,pending_source_verification
+3,glass|plastic,4,Transparent bottle-like object with material not conclusively identifiable,quarantine,Conflicting labels cannot be resolved from available visual evidence,pending_source_verification
