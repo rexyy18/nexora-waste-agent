@@ -1,0 +1,80 @@
+{
+    "dataset": "MWCD",
+    "random_state": 42,
+    "method": "StratifiedGroupKFold",
+    "near_duplicate_grouping": true,
+    "total_images": 32673,
+    "class_mapping": {
+        "battery": 0,
+        "cardboard": 1,
+        "glass": 2,
+        "metal": 3,
+        "organic": 4,
+        "paper": 5,
+        "plastic": 6,
+        "textile": 7,
+        "trash": 8
+    },
+    "grouping_statistics": {
+        "candidate_relationships_inspected": 1888,
+        "matched_candidate_relationships": 1672,
+        "unique_image_groups": 31353,
+        "images_connected_to_other_images": 1320
+    },
+    "splits": {
+        "train": {
+            "image_count": 23337,
+            "percentage": 71.43,
+            "class_distribution": {
+                "battery": 1215,
+                "cardboard": 1973,
+                "glass": 2984,
+                "metal": 1778,
+                "organic": 1807,
+                "paper": 2062,
+                "plastic": 2417,
+                "textile": 7828,
+                "trash": 1273
+            },
+            "manifest": "data/splits/train.csv"
+        },
+        "validation": {
+            "image_count": 4667,
+            "percentage": 14.28,
+            "class_distribution": {
+                "battery": 243,
+                "cardboard": 395,
+                "glass": 596,
+                "metal": 355,
+                "organic": 362,
+                "paper": 412,
+                "plastic": 484,
+                "textile": 1566,
+                "trash": 254
+            },
+            "manifest": "data/splits/validation.csv"
+        },
+        "test": {
+            "image_count": 4669,
+            "percentage": 14.29,
+            "class_distribution": {
+                "battery": 243,
+                "cardboard": 395,
+                "glass": 597,
+                "metal": 355,
+                "organic": 362,
+                "paper": 412,
+                "plastic": 484,
+                "textile": 1566,
+                "trash": 255
+            },
+            "manifest": "data/splits/test.csv"
+        }
+    },
+    "verification": {
+        "all_images_assigned_once": true,
+        "no_image_overlap": true,
+        "no_near_duplicate_group_overlap": true,
+        "all_nine_categories_present_in_each_subset": true
+    }
+}
