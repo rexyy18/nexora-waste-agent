@@ -1,0 +1,24 @@
+{
+    "dataset": "MWCD",
+    "original_images_found": 35168,
+    "valid_images_inspected": 35168,
+    "retained_images": 32673,
+    "same_category_exact_duplicates_removed": 2483,
+    "cross_category_conflict_groups": 3,
+    "cross_category_images_quarantined": 12,
+    "invalid_images": [],
+    "ignored_images": [],
+    "retained_class_distribution": {
+        "battery": 1701,
+        "cardboard": 2763,
+        "glass": 4177,
+        "metal": 2488,
+        "organic": 2531,
+        "paper": 2886,
+        "plastic": 3385,
+        "textile": 10960,
+        "trash": 1782
+    },
+    "near_duplicates_removed": 0,
+    "cleaning_policy": "Retain one copy of same-category exact duplicates; quarantine all copies of cross-category exact duplicate groups; retain near-duplicate candidates."
+}
