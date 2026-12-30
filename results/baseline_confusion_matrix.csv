@@ -1,0 +1,10 @@
+,battery,cardboard,glass,metal,organic,paper,plastic,textile,trash
+battery,241,1,0,1,0,0,0,0,0
+cardboard,1,382,0,2,0,5,0,4,1
+glass,2,1,573,5,4,4,5,2,1
+metal,1,1,6,337,1,2,5,0,2
+organic,0,1,0,0,350,1,0,1,9
+paper,4,25,1,2,0,371,1,5,3
+plastic,0,8,33,24,0,4,395,7,13
+textile,1,5,3,5,2,2,1,1542,5
+trash,0,3,0,3,3,5,3,5,233
