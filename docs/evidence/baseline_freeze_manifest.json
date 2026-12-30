@@ -1,0 +1,65 @@
+{
+    "project": "Nexora",
+    "stage": "Stage 16 - Baseline Freeze",
+    "architecture": "ResNet18",
+    "classes": [
+        "battery",
+        "cardboard",
+        "glass",
+        "metal",
+        "organic",
+        "paper",
+        "plastic",
+        "textile",
+        "trash"
+    ],
+    "best_checkpoint_epoch": 10,
+    "validation_accuracy": 0.9485751017784444,
+    "validation_macro_f1": 0.937507699544526,
+    "test_metrics": {
+        "accuracy": 0.9475262368815592,
+        "precision": 0.9347316859736831,
+        "recall": 0.9388671902602912,
+        "macro_f1": 0.9357041501545957,
+        "loss": 0.1829316341377245,
+        "test_images": 4669
+    },
+    "files": {
+        "best_model": {
+            "filename": "resnet18_baseline_best.pth",
+            "size_bytes": 44806027,
+            "sha256": "4d832a931c9c8169d880e5e742feb194a9ccad9615ec5376f5354e9115568d88"
+        },
+        "latest_model": {
+            "filename": "resnet18_baseline_last.pth",
+            "size_bytes": 134310845,
+            "sha256": "7c8d802bb1e46e908c6afb2a3daee06a7712a879238fedf5554bb8e1bcbf8e5a"
+        },
+        "training_history": {
+            "filename": "baseline_training_history.csv",
+            "size_bytes": 1575,
+            "sha256": "187b7f6143824a33753ab3c8bf8341bf0206cd4461313830bf6703e5f3782f0b"
+        },
+        "test_metrics": {
+            "filename": "baseline_test_metrics.csv",
+            "size_bytes": 177,
+            "sha256": "2b17b6dde1b0bf098c9d9d5e0e0d3d165763f228c19daf9a99c4c8b4421eae6f"
+        },
+        "classification_report": {
+            "filename": "baseline_classification_report.csv",
+            "size_bytes": 889,
+            "sha256": "3d1c0d528ad2d1dface0d1d00e7bb92a151f57bfa932c8d5dd2b693cd1ee6c51"
+        },
+        "confusion_matrix": {
+            "filename": "baseline_confusion_matrix.csv",
+            "size_bytes": 318,
+            "sha256": "ac924d0059b82bea1f2dc59f391ebd1f75e91c334f06397c50bef7971ea8dd2f"
+        },
+        "configuration": {
+            "filename": "resnet18_baseline_config.json",
+            "size_bytes": 987,
+            "sha256": "c76bc17f7bcfa40495d86cd2369d2eaf993a47f7c69cc8693e232f3e597687cd"
+        }
+    },
+    "created_at_utc": "2026-12-30T16:43:11.395058+00:00"
+}
