@@ -1,0 +1,30 @@
+{
+    "total_images": 35168,
+    "number_of_classes": 9,
+    "class_counts": {
+        "battery": 1727,
+        "cardboard": 3166,
+        "glass": 4678,
+        "metal": 2911,
+        "organic": 2547,
+        "paper": 3496,
+        "plastic": 3897,
+        "textile": 10964,
+        "trash": 1782
+    },
+    "class_percentages": {
+        "cardboard": 9.0,
+        "plastic": 11.08,
+        "battery": 4.91,
+        "organic": 7.24,
+        "textile": 31.18,
+        "trash": 5.07,
+        "paper": 9.94,
+        "glass": 13.3,
+        "metal": 8.28
+    },
+    "image_formats": {
+        ".jpg": 35167,
+        ".jpeg": 1
+    }
+}

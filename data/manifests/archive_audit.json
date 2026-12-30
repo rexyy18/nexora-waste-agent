@@ -1,0 +1,9 @@
+{
+    "archive": "Waste_classification_dataset.zip",
+    "archive_size_bytes": 1224132688,
+    "total_files": 35168,
+    "image_files": 35168,
+    "top_level_structure": {
+        "final_merged_dataset": 35168
+    }
+}

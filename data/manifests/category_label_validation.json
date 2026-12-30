@@ -1,0 +1,68 @@
+{
+    "dataset": "MWCD",
+    "dataset_root": "final_merged_dataset",
+    "total_images": 35168,
+    "number_of_classes": 9,
+    "mapping_valid": true,
+    "class_mapping": [
+        {
+            "index": 0,
+            "folder": "battery",
+            "label": "Battery"
+        },
+        {
+            "index": 1,
+            "folder": "cardboard",
+            "label": "Cardboard"
+        },
+        {
+            "index": 2,
+            "folder": "glass",
+            "label": "Glass"
+        },
+        {
+            "index": 3,
+            "folder": "metal",
+            "label": "Metal"
+        },
+        {
+            "index": 4,
+            "folder": "organic",
+            "label": "Organic"
+        },
+        {
+            "index": 5,
+            "folder": "paper",
+            "label": "Paper"
+        },
+        {
+            "index": 6,
+            "folder": "plastic",
+            "label": "Plastic"
+        },
+        {
+            "index": 7,
+            "folder": "textile",
+            "label": "Textile"
+        },
+        {
+            "index": 8,
+            "folder": "trash",
+            "label": "Trash"
+        }
+    ],
+    "class_distribution": {
+        "battery": 1727,
+        "cardboard": 3166,
+        "glass": 4678,
+        "metal": 2911,
+        "organic": 2547,
+        "paper": 3496,
+        "plastic": 3897,
+        "textile": 10964,
+        "trash": 1782
+    },
+    "missing_categories": [],
+    "unknown_categories": {},
+    "images_outside_categories": []
+}
